@@ -1,0 +1,35 @@
+{
+  "exported_at": "2026-12-11T22:55:05Z",
+  "files": {
+    "data/contributions.json": {
+      "bytes": 106506,
+      "rows": 34,
+      "sha256": "3703224c1eef7060e671ee8ef5efd2507480e2576c430e1771ff0c3af1261594"
+    },
+    "data/notes.json": {
+      "bytes": 13752,
+      "rows": 20,
+      "sha256": "58876c16c5af35f5d275ab9eae1c2c269ecff3f1684d69d1706320bf9fbc07f3"
+    },
+    "data/papers.json": {
+      "bytes": 4310427,
+      "rows": 6211,
+      "sha256": "7e01b636f615695bbeca54e7764efe61426b233e2f26bd272e1e15e26c01f51f"
+    },
+    "data/problems.json": {
+      "bytes": 9676383,
+      "rows": 2186,
+      "sha256": "ea204bd6992e7637b95774602a406224453b601022524285b308c1e64440b88d"
+    },
+    "data/relations.json": {
+      "bytes": 5223586,
+      "rows": 35048,
+      "sha256": "25e00bb3fd502efb5acf87f241dc1d27ab8cdfea158b59459745bc26edc40840"
+    }
+  },
+  "license": "CC BY 4.0",
+  "license_scope": "Project text and data. Third-party papers, archives, linked files and code retain their own terms.",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "schema": "seti-commons-public-v1",
+  "source": "https://seticommons.org/api/v1/export/all.json"
+}
