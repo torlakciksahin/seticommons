@@ -11,10 +11,10 @@ Each file is a UTF-8 JSON array. IDs connect these tables within the same snapsh
 | File | Rows | How to use it |
 | --- | ---: | --- |
 | [problems](data/problems.json) | 2,186 | Read the question, required evidence and data sources. Follow `parent` to a broader question. |
-| [contributions](data/contributions.json) | 34 | Join `problem` to the question ID. Inspect the method, code revision, reported outputs and released checks. |
+| [contributions](data/contributions.json) | 46 | Join `problem` to the question ID. Inspect the method, code revision, reported outputs and released checks. |
 | [papers](data/papers.json) | 6,211 | Resolve `references` and `target_paper` to paper IDs. Use the identifiers to read the original study. |
 | [relations](data/relations.json) | 35,048 | Follow a directed `source` → `target` edge. Only `cites` denotes a citation. |
-| [notes](data/notes.json) | 20 | Join `problem` to the question ID for discussion and context. |
+| [notes](data/notes.json) | 21 | Join `problem` to the question ID for discussion and context. |
 
 To count independently reproduced contributions by question, run this in the snapshot directory.
 
