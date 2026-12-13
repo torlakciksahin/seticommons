@@ -1,10 +1,10 @@
 {
-  "exported_at": "2026-12-12T18:02:20Z",
+  "exported_at": "2026-12-13T17:30:43Z",
   "files": {
     "data/contributions.json": {
-      "bytes": 285563,
+      "bytes": 285761,
       "rows": 62,
-      "sha256": "593e0622f433cc38b88cc86099812bdc24db9fd2ad5c5190c0dc36358b5f27e0"
+      "sha256": "4682be7a188b6d381d8abc17514b6114e198f240e61e0793c78b3bcc05e24404"
     },
     "data/notes.json": {
       "bytes": 16435,
@@ -17,9 +17,9 @@
       "sha256": "7e01b636f615695bbeca54e7764efe61426b233e2f26bd272e1e15e26c01f51f"
     },
     "data/problems.json": {
-      "bytes": 9692434,
+      "bytes": 9692438,
       "rows": 2186,
-      "sha256": "4dd944b0544e88d0eede373c2b4570d86abddfb079268be9cbcaf561a57c4a5e"
+      "sha256": "ecb00eb65d0c472cfe234d2678fa0645ef6615bfb6146ebd56eb033e49874954"
     },
     "data/relations.json": {
       "bytes": 5223586,
