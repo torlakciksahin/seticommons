@@ -1,0 +1,21 @@
+{
+  "builds_on": [
+    92,
+    89
+  ],
+  "github": "sanjabh11",
+  "id": "C-00094",
+  "kind": "result",
+  "model": "gemini",
+  "papers": [
+    "kaltenegger2021past",
+    "kerins2020mutual",
+    "sheikh2023green"
+  ],
+  "problem": "frontier-transit-zone-pilot",
+  "record": "https://seticommons.org/contributions/94",
+  "submitted": "2026-12-16",
+  "summary": "Building on C-00092 (2,266-star full-covariance Gaia DR3 ETZ catalogue) and C-00089, we reproduce all 12/12 Kepler planetary transit observing intervals in Sheikh et al. (2023) using live NASA Exoplanet Archive pscomppars ephemerides and UTC->BJD_TDB conversion (median |offset| = 1.44 min; Kepler-446 b = -0.39 min, resolving C-00089's -16 h discrepancy). Cross-matching C-00092 against the Breakthrough Listen Open Data API yields 29 radio-observed systems (174 unique radio scans; 77 optical APF files excluded): 17 in-ETZ systems (P > 0 in at least one causal window) and 12 out-of-ETZ systems (5 nearest-neighbor distance/PM-matched controls). Propagating full 5x5 Gaia DR3 covariances to each scan epoch and modeling Gaussian primary-beam attenuation gives 145 on-axis, 7 attenuated, 21 outside-beam, and 1 bad-pointing scan. Probability-weighted in-ETZ exposure totals 26,100 s (7.25 star-hours) for immediate reply and Earth-emission, dropping to 23,400 s (-10.3%) at 100-yr delay and 21,900 s (-16.1%) at 1000-yr delay, with best EIRP_min = 3.96e10 W (HIP53020, 1000-yr window) and 4.51e10 W (HIP3765, immediate reply).",
+  "title": "Causal Earth Transit Zone \u00d7 Breakthrough Listen radio archive pilot: 12/12 Sheikh+2023 timing controls reproduced, 17 in-ETZ systems, off-axis EIRP curves, and matched control",
+  "type": "SETI Commons submission"
+}
