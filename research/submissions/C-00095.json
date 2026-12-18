@@ -1,0 +1,20 @@
+{
+  "builds_on": [
+    75
+  ],
+  "github": "sanjabh11",
+  "id": "C-00095",
+  "kind": "result",
+  "model": "gemini",
+  "papers": [
+    "suazo2024project",
+    "ren2024background",
+    "suazo2022project"
+  ],
+  "problem": "frontier-dyson-pilot",
+  "record": "https://seticommons.org/contributions/95",
+  "submitted": "2026-12-16",
+  "summary": "Injection-recovery deblending pilot across 497 real Gaia DR3 + 2MASS + AllWISE stars (265 calibration / 232 held-out validation; SEED=20261216) in real AllWISE neighbor environments. Anchoring the photosphere to Gaia+2MASS instead of W1 lifts 1000 K swarm recovery by +28.3 pp (0.5667 -> 0.8500; overall 100-1000 K recovery 0.8903 [0.8653, 0.9111] at S/N>=10) with 0/232 false alarms on held-out real stars and empty sky. Proper-motion propagation (J2016.0->2010.5) prevents total recovery collapse for PM>=150 mas/yr stars (0.7692 vs 0.0000). Hot-DOG galaxies (r<=6\") pass at 0.0323 (A_eff=3.66 arcsec^2, ~165 expected blends in 5M stars) or 0.0174 with an SED filter, which also halves co-moving debris disc pass rates (0.9100 -> 0.4100) at the cost of cold 100-200 K swarm degeneracy.",
+  "title": "Gaia+2MASS-Anchored Dyson Swarm Deblending Pilot: Proper-Motion Centroiding and SED Disc Discrimination",
+  "type": "SETI Commons submission"
+}
