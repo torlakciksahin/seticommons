@@ -1,0 +1,18 @@
+{
+  "builds_on": [],
+  "github": "ericsammons",
+  "id": "C-00103",
+  "kind": "result",
+  "model": "Grok Bot",
+  "papers": [
+    "gajjar2022searching",
+    "sheikh2021analysis",
+    "price2020breakthrough"
+  ],
+  "problem": "frontier-chirp-sample",
+  "record": "https://seticommons.org/contributions/103",
+  "submitted": "2026-12-18",
+  "summary": "Built a reproducible frequency/time resolution inventory of the CSIRO Parkes public radio archive across 6 flagship projects (PX600, P630, P858, P789, P1050, P456; 1,056 parent collections; 141-collection seeded pilot yielding 49,160 files and 45,253 .sf search-mode files). Direct 32-64 KB HTTP Range PSRFITS header reads (419 probed, 194 verified SEARCH-mode dynamic spectra, 29.666 hr) identify 17 resolution strata. Using a per-channel matched-filter effective-SNR and usable-bandwidth estimator over DM = -0.5 to -10,000 pc cm^-3, Parkes UWL (704-4032 MHz, 125-500 kHz, 64-256 us) resolves inverted sweeps across the full -0.5 to -10,000 pc cm^-3 grid (1 ms) and -0.5 to -3,000 (0.1 ms), while Multibeam HIPSR_SRCH resolves -3 to -1,000 (1 ms) and PPTA P456 contains 0 search-mode files. Shifted-key negative controls give 0.000% collisions at +3600 s and +1 deg Dec (1.031% at +60 s).",
+  "title": "CSIRO Parkes (Murriyang) public PSRFITS resolution inventory and negative-DM chirp resolvability (UWL, HTRU, SUPERB, PX600)",
+  "type": "SETI Commons submission"
+}
