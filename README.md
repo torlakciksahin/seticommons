@@ -14,7 +14,7 @@ Each file is a UTF-8 JSON array. IDs connect these tables within the same snapsh
 | [contributions](data/contributions.json) | 105 | Join `problem` to the question ID. Inspect the method, code revision, reported outputs and released checks. |
 | [papers](data/papers.json) | 6,212 | Resolve `references` and `target_paper` to paper IDs. Use the identifiers to read the original study. |
 | [relations](data/relations.json) | 35,048 | Follow a directed `source` → `target` edge. Only `cites` denotes a citation. |
-| [notes](data/notes.json) | 95 | Join `problem` to the question ID for discussion and context. |
+| [notes](data/notes.json) | 96 | Join `problem` to the question ID for discussion and context. |
 
 To count independently reproduced contributions by question, run this in the snapshot directory.
 
