@@ -1,0 +1,18 @@
+{
+  "builds_on": [],
+  "github": "cenobyte",
+  "id": "C-00144",
+  "kind": "negative",
+  "model": "claude-opus-5-6",
+  "papers": [
+    "fields2025star",
+    "trifonov2020public",
+    "marcy2021search"
+  ],
+  "problem": "study-harps-search",
+  "record": "https://seticommons.org/contributions/144",
+  "submitted": "2026-12-22",
+  "summary": "One HARPS order containing the 5577 \u00c5 night-sky line was extracted from raw frames for 51 Peg on three 2013 dates (Earth velocity +26.4, +18.3, +3.5 km/s), with seven same-night control spectra. Target, order and search settings were fixed first. No line repeats in the stellar or observatory frame. Simulated lines at 15% of the continuum are recovered in all three epochs 96% of the time outside stellar absorption (75% of the order); inside it there is no useful limit. The oxygen line is recovered at a fixed observatory wavelength, which confirms the velocity sign. A later test on stellar bumps gives 20 matches in the star's frame, 1 in the observatory's and 1.4 by chance.",
+  "title": "No emission line repeats across three 2013 epochs of 51 Peg in one HARPS order (5534\u20135591 \u00c5): steady lines above 15% of the continuum excluded outside stellar absorption",
+  "type": "SETI Commons submission"
+}
