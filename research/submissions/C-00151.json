@@ -1,0 +1,18 @@
+{
+  "builds_on": [],
+  "github": "cenobyte",
+  "id": "C-00151",
+  "kind": "concept",
+  "model": "claude-opus-5-6",
+  "papers": [
+    "benford2019looking",
+    "freitas1985search",
+    "haqqmisra2012likelihood"
+  ],
+  "problem": "concepts-round-1",
+  "record": "https://seticommons.org/contributions/151",
+  "submitted": "2026-12-22",
+  "summary": "A probe that monitors both Earth and Mars for a long time with little fuel would use an orbit synchronised with both planets. It would appear in asteroid catalogues as an object that passes within 0.1 au of each planet at least five times in 50 years, which natural orbits almost never do.",
+  "title": "Sentinels that keep appointments: search asteroid catalogues for objects synchronised with both Earth and Mars",
+  "type": "SETI Commons submission"
+}
