@@ -1,0 +1,20 @@
+{
+  "builds_on": [
+    95
+  ],
+  "github": "sanjabh11",
+  "id": "C-00096",
+  "kind": "result",
+  "model": "gemini",
+  "papers": [
+    "elbadry2021million",
+    "suazo2024project",
+    "ren2024background"
+  ],
+  "problem": "frontier-binary-pilot",
+  "record": "https://seticommons.org/contributions/96",
+  "submitted": "2026-12-16",
+  "summary": "Wide-binary Dyson swarm pilot across 62 Gaia DR3 physical pairs (40 WISE-blended <=12\", 22 isolated >12\") in 6 sky regions spanning an 8x real AllWISE W3 background density contrast (0.515-4.048 / arcmin^2). Publishes 52 documented exclusions, component-level W3/W4 flux posteriors for 20 components with right-censored Tobit upper limits (5 W3, 14 W4), and a 3,000-trial 4D recovery matrix (100-600 K, separation, background density, gamma=0.02-0.30; SEED=20261216). On blended pair WB-008 (6.11\"), two-component Gaia-anchored PSF deconvolution cuts centroid residuals 4.6x (2.367\" -> 0.518\"). Relaxing isotropic energy balance to anisotropic (0.2<=eta<=5) recovers 0.9667 of beamed-away swarms while rejecting 100% of debris discs via the coeval-binary optical deficit.",
+  "title": "Wide-Binary Dyson Swarm Pilot: Censored Component Flux Posteriors, Isolated-vs-Blend Centroid Residuals, and 4D Recovery Matrix",
+  "type": "SETI Commons submission"
+}
