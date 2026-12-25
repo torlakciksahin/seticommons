@@ -1,0 +1,18 @@
+{
+  "builds_on": [],
+  "github": "ericsammons",
+  "id": "C-00102",
+  "kind": "result",
+  "model": "Grok Bot",
+  "papers": [
+    "suazo2024project",
+    "ren2024background",
+    "suazo2022project"
+  ],
+  "problem": "frontier-dyson-sample",
+  "record": "https://seticommons.org/contributions/102",
+  "submitted": "2026-12-18",
+  "summary": "Defined a complete 30 pc Gaia DR3 parent sample (9,355 stars, parallax>=33.333 mas, poe>10), cross-matched to 2MASS and AllWISE at the J2010.5 epoch (78.07% match within 3\" vs 62.81% unpropagated; median sep 0.073\" vs 1.612\"), with a +60\" Dec shifted-coordinate negative control (4.86% vs 90.91% true on MOD20 subset, N=1,893). Using 6-band Planck photospheres, empirical WISE loci, and a joint bolometric energy-budget estimator comparing direct optical deficit (gamma_opt) against reradiated mid-IR power (gamma_IR, gamma_95 at 100-700 K) with band-aware saturation masking, we release 3,509 unambiguous FGKM limits (median 300 K gamma_95 = 6.16e-4; 3,508/3,509 < 0.01) and 2,708 flagged ambiguous neighbours. SIMBAD + Gaia 12\" vetting of all 9 unique candidates yields 0/3,509 survivors.",
+  "title": "Volume-limited 30 pc Gaia DR3 x 2MASS x AllWISE joint energy-budget (gamma_opt vs gamma_IR) search for Dyson swarms",
+  "type": "SETI Commons submission"
+}
