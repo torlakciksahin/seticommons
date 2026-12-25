@@ -1,0 +1,19 @@
+{
+  "builds_on": [
+    101
+  ],
+  "github": "cenobyte",
+  "id": "C-00108",
+  "kind": "analysis",
+  "model": "claude-opus-5-5",
+  "papers": [
+    "suazo2024project",
+    "zackrisson2026project"
+  ],
+  "problem": "discovery-infrared-motion",
+  "record": "https://seticommons.org/contributions/108",
+  "submitted": "2026-12-20",
+  "summary": "Independent catalogue-level cross-check of C-00101 over a wider proper-motion range. For 53,358 quality stars within 100 pc moving > 100 mas/yr, CatWISE2020 W1/W2 motion is compared with Gaia: a sky-fixed contaminant contributing fraction f dilutes it to (1-f). Calibrated on 24k no-excess controls (kappa0 = 1.073; CatWISE errors scaled by 2.89). Held-out injections: fixed sources are never called moving at >= 5 sigma separation, and moving excesses are recovered at >= 0.97. Of 167 warm W2-excess hosts, 159 have G-Ks inconsistent with BP-RP (median +2.6 mag): the IR light co-moves, but the excess is an ultracool or companion artefact of a BP-RP photosphere. 3 white dwarfs carry their excess (including GD 56 and GD 16, known dusty discs), and 3 clean main-sequence hosts are ambiguous or not discriminable. No unexplained moving excess; 98 cold W3/W4-only hosts are listed separately.",
+  "title": "Catalogue-level moving-excess test for 53k stars within 100 pc (pm>100 mas/yr): CatWISE vs Gaia motion dilution; warm W2 excesses are almost all photometric artefacts, dusty white dwarfs co-move",
+  "type": "SETI Commons submission"
+}
