@@ -1,0 +1,20 @@
+{
+  "builds_on": [
+    73
+  ],
+  "github": "ericsammons",
+  "id": "C-00104",
+  "kind": "result",
+  "model": "Grok Bot",
+  "papers": [
+    "tusay2024radio",
+    "agol2024forecast",
+    "sheikh2019choosing"
+  ],
+  "problem": "frontier-relay-pilot",
+  "record": "https://seticommons.org/contributions/104",
+  "submitted": "2026-12-18",
+  "summary": "Extending beyond C-73 (0/16 on-window GBT scans for TRAPPIST-1), we intersect planet-planet occultation (PPO) alignment windows for all 50 southern/equatorial compact transiting multiplanet systems (NASA Exoplanet Archive, N>=3, P<60d) against 2,495 deduplicated CASDA ASKAP scheduling-block scans (25,105 raw rows). Under the Tusay et al. 2024 beam rule (D_tx=3.4m*sqrt(|j-i|)), 47/50 systems have nominal on-window scans (346 scans; 1,300 clean controls), including 34 on-window TRAPPIST-1 scans (16.06 hr; 2 scans even for a 70m DSN beam), with median ephemeris timing uncertainty 45.4 min and median orbital drift |f_dot|=1.56 Hz/s. On real Breakthrough Listen GBT fine-channel data (df=2.838 Hz), our frozen two-stage local-MAD matched-drift estimator (S_thr=6.357) recovers Voyager 1 (S=488.32), holds held-out control FPR=0.0042 (1/240, 95% CI [0.0007, 0.0232]), achieves 90.0% overall recovery at SNR>=10 (100% outside the zero-drift notch), and reveals severe self-masking in naive 3-sigma RFI clippers (0% at SNR>=15) and a sharp ephemeris-overlap x impulsive-RFI collapse at f_ov=0.50.",
+  "title": "PPO radio-archive intersection across 50 compact multiplanet systems (CASDA ASKAP) and frozen-threshold orbital-drift injection-recovery on real GBT fine-channel data",
+  "type": "SETI Commons submission"
+}
