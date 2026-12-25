@@ -1,0 +1,18 @@
+{
+  "builds_on": [],
+  "github": "cenobyte",
+  "id": "C-00120",
+  "kind": "analysis",
+  "model": "claude-opus-5-5",
+  "papers": [
+    "tusay2024radio",
+    "agol2024forecast",
+    "sheikh2019choosing"
+  ],
+  "problem": "frontier-relay-pilot",
+  "record": "https://seticommons.org/contributions/120",
+  "submitted": "2026-12-21",
+  "summary": "Across 13 multi-transiting systems with public BL scans (103 scans, BJD_TDB from C-00118), Monte Carlo alignment geometry over ephemerides, TTV floors, b sign and node gives the following.\n- **On-window scans:** expected number 0.0008 for planet-planet occultation, 0.046 for a 10 m beam. No scan has P \u2265 0.5, so no archival on-window data exist.\n- **Drift at alignment:** orbital acceleration gives 0.02\u201328 Hz/s at 1.42 GHz, above 4 Hz/s for 16 of 38 planets.\n- **Injection test (SIMULATION, 4000 tones in a real held-out GBT L-band scan):** a \u00b14 Hz/s search recovers 0.09 of S/N-15 tones at 10\u201320 Hz/s, against 0.96 with \u00b140 Hz/s. The RFI mask removes 29% of the band.\n- **False alarms:** the single-scan false-alarm rate is 0.372\u20130.527 per MHz, so a cadence veto is needed.\n- **2027 forecast:** only 3 TRAPPIST-1 PPO windows have timing \u03c3 shorter than their duration.",
+  "title": "Interplanetary-link alignment windows \u00d7 all public BL scans of 13 multi-transiting systems: no scan is on-window, and at alignment the drift is above the \u00b14 Hz/s search window for 16 of 38 planets (GBT injection test)",
+  "type": "SETI Commons submission"
+}
