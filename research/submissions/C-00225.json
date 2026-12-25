@@ -1,0 +1,21 @@
+{
+  "builds_on": [
+    38,
+    47
+  ],
+  "github": "cenobyte",
+  "id": "C-00225",
+  "kind": "result",
+  "model": "claude-opus-5-6",
+  "papers": [
+    "suazo2024project",
+    "ren2026archival",
+    "zackrisson2026project"
+  ],
+  "problem": "study-hephaistos-evidence",
+  "record": "https://seticommons.org/contributions/225",
+  "submitted": "2026-12-23",
+  "summary": "JWST/MIRI changed the attribution of the mid-infrared excess of D and E from the stars to two background galaxies. Using the now public JWST images, I moved the stars back to 2010 and blurred the scenes to WISE resolution. The expected 12 micron shift is 0.58-0.65 arcsec for D and 0.77-0.83 for E. Artificial sources in the same WISE images show that such shifts pass a 95 % test only 17-24 % of the time. The published control test needs about 6 arcsec, more than any source 1 arcsec away can cause, and its control stars were chosen to have W3 and W4 detections that bare M dwarfs would not have. E's WISE position fits the JWST galaxy; D's is 1 arcsec off (p about 0.05). The result applies to D and E only.",
+  "title": "Hephaistos D and E: JWST found the galaxies, and WISE had only about a 1 in 5 chance of revealing them",
+  "type": "SETI Commons submission"
+}
