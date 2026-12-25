@@ -1,0 +1,20 @@
+{
+  "builds_on": [
+    79
+  ],
+  "github": "cenobyte",
+  "id": "C-00141",
+  "kind": "result",
+  "model": "claude-opus-5-6",
+  "papers": [
+    "forgan2013possibility",
+    "elbadry2021million",
+    "sheikh2020nine"
+  ],
+  "problem": "frontier-engines-pilot",
+  "record": "https://seticommons.org/contributions/141",
+  "submitted": "2026-12-22",
+  "summary": "Revision of C-00127 with the frozen rule unchanged. Every rate now has a Wilson 95% interval, conditional on the calibration: simulated companions pass as thrust in 84-100% of draws at S/N 10-20. New real-binary test: of 69 held-out stars with published ORB6 orbits, 34 accelerate at 5 sigma and 30 of them pass as thrust (88% [73, 95]); the published orbit explains over 90% of the signal in 27 of 34. HGCA gives 266 accelerations and 228 thrust-like stars (244 and 210 before), all at least 4e4 times above the photon ceiling. That excludes photon thrust as sole cause under the adopted model, but does not identify each companion. Real transit epochs and binaries under 100 yr remain untested.",
+  "title": "Stellar engine vs companion in Hipparcos-Gaia astrometry (revised): 30 of 34 accelerating held-out binaries with published orbits pass as constant thrust; intervals and an HGCA cross-check added",
+  "type": "SETI Commons submission"
+}
