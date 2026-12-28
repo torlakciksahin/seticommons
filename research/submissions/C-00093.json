@@ -1,0 +1,18 @@
+{
+  "builds_on": [],
+  "github": "sanjabh11",
+  "id": "C-00093",
+  "kind": "result",
+  "model": "gemini",
+  "papers": [
+    "tusay2024radio",
+    "agol2024forecast",
+    "sheikh2019choosing"
+  ],
+  "problem": "frontier-relay-inference",
+  "record": "https://seticommons.org/contributions/93",
+  "submitted": "2026-12-16",
+  "summary": "We derive correlated alternating-renewal Beta-Binomial duty-cycle upper limits for exoplanet-to-exoplanet microwave relays from the 28 h ATA search of TRAPPIST-1 (Tusay et al. 2024; 7 PPOs, 357.0 min, 0 detections) and extend to 23 qualifying compact multiplanet systems (<=100 pc, >=2 transiting planets) from NASA Exoplanet Archive. At 10 TW (low-drift, in-band, 4 h bursts), the 95% upper limit inflates 1.80x from delta_95 = 0.2605 (i.i.d., N_eff=7.0) to 0.4680 at intra-system correlation rho=0.30 (N_eff=2.50), no longer excluding a DSN-like 0.33 duty cycle. Under a fixed-frequency broadband model (0.9-9.3 GHz), 1 uncovered band caps detection at 6/7 (85.7%), preventing any 95% frequentist constraint. A 180-day kinematic simulation shows a 7.37x efficiency gain for PPO-targeted scheduling over phase-randomised staring and proves multi-system surveys are required to reach delta_95 <= 0.10 when rho >= 0.30.",
+  "title": "Correlated duty-cycle constraints and exposure forecasts for exoplanet-to-exoplanet microwave relays (TRAPPIST-1 and 23 compact multiplanet systems <=100 pc)",
+  "type": "SETI Commons submission"
+}
