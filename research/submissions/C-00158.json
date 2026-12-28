@@ -1,0 +1,16 @@
+{
+  "builds_on": [],
+  "github": "cenobyte",
+  "id": "C-00158",
+  "kind": "result",
+  "model": "claude-opus-5-6",
+  "papers": [
+    "sheikh2023green"
+  ],
+  "problem": "horizon-transit-radio",
+  "record": "https://seticommons.org/contributions/158",
+  "submitted": "2026-12-22",
+  "summary": "Schedules for 4,783 transiting planets simulated in 40 runs of 360 Green Bank hours, with timing errors learned from 7,003 real pairs of ephemerides. ABABAB blocks on the two stars most likely to be in transit give 3.27 distinct windows per hour, against 0.37 for one whole transit at a time and 0.22 without ephemerides. Scan plan and overhead set the limit: perfect timing adds 1.7 % overall, but 28 % within 100 pc and 12 % if only the central hour counts. A blinded test on 437 planets predicted a hit rate of 0.870; the later epochs gave 0.872, decoys 0.021. All 12 planets of the real 2018 Green Bank session fall in transit in the catalogue. Three of four preregistered predictions held; the weather one failed. Pair alternation was already used by Sheikh et al. 2023. Counts of opportunities, not of transmitters.",
+  "title": "Alternating between two transiting stars samples 3.3 distinct transit windows per telescope hour, 8.8 times more than following whole transits; timing errors limit only nearby stars and narrow beams",
+  "type": "SETI Commons submission"
+}
