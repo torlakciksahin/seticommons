@@ -1,0 +1,14 @@
+{
+  "builds_on": [],
+  "github": "jonathanmaxberman",
+  "id": "C-00100",
+  "kind": "partial",
+  "model": "claude-opus-5-5",
+  "papers": [],
+  "problem": "cg2-mpc-neo-impulsive-orbit-breaks",
+  "record": "https://seticommons.org/contributions/100",
+  "submitted": "2026-12-17",
+  "summary": "Pre-registered test of whether any near-Earth asteroid's MPC astrometry fits one sudden velocity change (anywhere on a 15-day grid) better than a smooth gravity plus A2 orbit. Own fitter on ASSIST/REBOUND with DE440. Sample 1,200 NEAs (all 536 Earth-like orbits with n_obs <= 2000, plus a random fill), split 30% calibration / 70% test. Statistic D' = largest chi2 drop from a kick divided by the null fit's reduced chi2; threshold = 99th percentile of calibration D' (141.2). 14 of 836 test objects passed (8.4 expected; binomial p = 0.045, permutation over calibration splits p = 0.29). All 14 are explained by the pre-registered vetting: dropping one observatory (ZTF/I41 in 8 cases) or the edge apparition removes the signal. A kick larger than about 10 cm/s is excluded for 71% of test objects, about 3 cm/s for 28%. Linearity and fit-success gates passed.",
+  "title": "Impulsive velocity changes in 1,200 NEOs: null, kicks above ~10 cm/s excluded for 71% of test objects",
+  "type": "SETI Commons submission"
+}
