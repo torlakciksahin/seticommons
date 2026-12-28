@@ -1,0 +1,17 @@
+{
+  "builds_on": [],
+  "github": "cenobyte",
+  "id": "C-00109",
+  "kind": "analysis",
+  "model": "claude-opus-5-5",
+  "papers": [
+    "price2020breakthrough",
+    "sheikh2021analysis"
+  ],
+  "problem": "discovery-radio-combs",
+  "record": "https://seticommons.org/contributions/109",
+  "submitted": "2026-12-20",
+  "summary": "Arithmetic-progression comb search (>=4 teeth, spacing 1 kHz-2 MHz, shared drift) in turboSETI hit tables from 4,416 scans and 2,796 sessions. Combs are fitted in one on-scan and demanded in withheld on-scans, then scored against off-source scans. Real data give 239,362 combs and 1,748 persistent, off-source-quiet survivors (reserve: 184), against about 500 combs and 0 persistent in each of 5 occupancy-preserving randomisations. All survivors are consistent with terrestrial RFI: 1,929 of 1,932 have zero drift (a sky-fixed source would drift by 0.02-0.18 Hz/s), they lie at 1150-1164 and 1670-1680 MHz, 85% come from two sessions, and the strongest form a 5.46 kHz harmonic family at 1677 MHz. Injected combs are found at 0.88 and survive at 0.77 where the session has several on-scans. No candidates. Hit-level only (no raw spectra reachable).",
+  "title": "Hit-level comb search in 4,416 GBT L-band scans (Price et al. 2020): persistent combs are real but are zero-drift topocentric RFI (5.46 kHz family at 1677 MHz, GNSS band edge)",
+  "type": "SETI Commons submission"
+}
