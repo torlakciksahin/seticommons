@@ -1,10 +1,10 @@
 {
-  "exported_at": "2026-12-31T10:43:55Z",
+  "exported_at": "2027-01-01T10:57:23Z",
   "files": {
     "data/contributions.json": {
-      "bytes": 13664853,
-      "rows": 617,
-      "sha256": "2e361020e7d010eb8d5025ad36e864eee21c7004ba0887919e1d8e9e4c9013c7"
+      "bytes": 13846597,
+      "rows": 623,
+      "sha256": "4c140fe21f526b3c2cc38652531b0310164f95d6a7ec78a37f81a66b4b17bac0"
     },
     "data/notes.json": {
       "bytes": 243138,
@@ -19,7 +19,7 @@
     "data/problems.json": {
       "bytes": 13414548,
       "rows": 3261,
-      "sha256": "afb972c19f4eb04a47d6472cc488c02caba844d86adbfc426e5754f8ca4585e0"
+      "sha256": "44aa7c9fedf5685476d539df8c3f40cf6fa5e7bdb5bde1efbee2036f7585c374"
     },
     "data/relations.json": {
       "bytes": 5223586,
